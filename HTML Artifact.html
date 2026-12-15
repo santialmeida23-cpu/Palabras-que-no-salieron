@@ -1,0 +1,445 @@
+<html lang="es-EC"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palabras Que No Salieron | Escritura emocional personalizada · Ecuador</title>
+<meta name="description" content="Escribimos cartas, discursos y mensajes para los momentos que importan. Desde $5. Paga con De Una o transferencia. Ecuador.">
+<style>
+  :root {
+    --tinta: #1a1a1a; --papel: #faf8f3; --acento: #8b4513;
+    --acento-claro: #c48a5a; --gris: #666; --linea: rgba(26,26,26,0.1);
+    --verde: #2e7d4f; --deuna: #00a19a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Georgia, serif; background: var(--papel); color: var(--tinta); line-height: 1.7; }
+  a { color: inherit; }
+  section { padding: 5rem 1.5rem; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  .etiqueta {
+    display: block; text-align: center; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--acento); font-family: Arial, sans-serif; font-size: 0.78rem; margin-bottom: 0.8rem;
+  }
+  .titulo { text-align: center; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 400; margin-bottom: 1rem; }
+  .subtitulo { text-align: center; color: var(--gris); max-width: 640px; margin: 0 auto 3rem; font-size: 1.05rem; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(250,248,243,0.96); backdrop-filter: blur(10px);
+    padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid var(--linea);
+  }
+  .logo { font-size: 1.1rem; letter-spacing: 2px; }
+  .btn-nav {
+    background: var(--tinta); color: var(--papel); padding: 0.6rem 1.3rem;
+    border-radius: 3px; text-decoration: none; font-family: Arial, sans-serif;
+    font-size: 0.82rem; letter-spacing: 1px; transition: 0.3s;
+  }
+  .btn-nav:hover { background: var(--acento); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 8rem 1.5rem 4rem;
+    background: radial-gradient(circle at top, #fff 0%, var(--papel) 60%);
+  }
+  .hero-content { max-width: 760px; }
+  .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); line-height: 1.15; font-weight: 400; margin-bottom: 1.5rem; }
+  .hero h1 em { color: var(--acento); }
+  .hero p { font-size: 1.15rem; color: var(--gris); margin-bottom: 2.5rem; }
+  .botones { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .btn {
+    display: inline-block; padding: 1.1rem 2.2rem; border-radius: 3px; text-decoration: none;
+    font-family: Arial, sans-serif; font-size: 0.95rem; letter-spacing: 1px; transition: 0.3s; text-align: center;
+  }
+  .btn-principal { background: var(--tinta); color: var(--papel); box-shadow: 0 4px 15px rgba(0,0,0,0.12); }
+  .btn-principal:hover { background: var(--acento); transform: translateY(-2px); }
+  .btn-secundario { border: 1px solid var(--acento); color: var(--acento); }
+  .btn-secundario:hover { background: var(--acento); color: var(--papel); }
+  .confianza {
+    margin-top: 2.5rem; font-family: Arial, sans-serif; font-size: 0.85rem; color: var(--gris);
+    display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center;
+  }
+
+  /* PROBLEMA */
+  .problema { background: var(--tinta); color: var(--papel); }
+  .problema .etiqueta { color: var(--acento-claro); }
+  .problema .titulo { color: var(--papel); }
+  .situaciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 2rem; margin-top: 2rem; }
+  .situacion { padding: 1.8rem; border-left: 2px solid var(--acento-claro); background: rgba(250,248,243,0.04); }
+  .situacion h3 { color: var(--acento-claro); font-weight: 400; margin-bottom: 0.8rem; font-size: 1.1rem; }
+  .situacion p { color: #ccc; font-size: 0.95rem; }
+
+  /* PRECIOS */
+  .precios-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.8rem; align-items: stretch;
+  }
+  .plan {
+    background: #fff; border: 1px solid var(--linea); border-radius: 6px; padding: 2.2rem 1.8rem;
+    display: flex; flex-direction: column; box-shadow: 0 6px 25px rgba(0,0,0,0.05); position: relative;
+  }
+  .plan.destacado { border: 2px solid var(--acento); transform: translateY(-8px); }
+  .plan .etiqueta-plan {
+    position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+    background: var(--acento); color: var(--papel); font-family: Arial, sans-serif;
+    font-size: 0.72rem; letter-spacing: 1px; padding: 0.3rem 0.9rem; border-radius: 20px; white-space: nowrap;
+  }
+  .plan h3 { font-weight: 400; font-size: 1.3rem; margin-bottom: 0.4rem; }
+  .plan .para { color: var(--gris); font-size: 0.92rem; font-style: italic; margin-bottom: 1.2rem; min-height: 2.6em; }
+  .precio { font-size: 3rem; color: var(--acento); line-height: 1; }
+  .precio small { font-size: 0.95rem; color: var(--gris); font-family: Arial, sans-serif; }
+  .plan ul { list-style: none; margin: 1.5rem 0; flex-grow: 1; }
+  .plan li { font-size: 0.92rem; color: var(--gris); padding: 0.45rem 0; border-bottom: 1px solid var(--linea); }
+  .plan li::before { content: "✓ "; color: var(--verde); font-weight: bold; }
+  .plan .btn { font-size: 0.85rem; padding: 0.9rem 1rem; margin-top: 0.4rem; width: 100%; }
+  .plan .btn + .btn { margin-top: 0.6rem; }
+  .btn-deuna { background: var(--deuna); color: #fff; }
+  .btn-deuna:hover { background: var(--tinta); }
+  .btn-transf { border: 1px solid var(--tinta); color: var(--tinta); }
+  .btn-transf:hover { background: var(--tinta); color: var(--papel); }
+  .nota-precios { text-align: center; margin-top: 2.5rem; color: var(--gris); font-size: 0.92rem; }
+
+  /* PROCESO */
+  .proceso { background: #f0ebe0; }
+  .pasos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2.5rem; margin-top: 2rem; }
+  .paso { text-align: center; }
+  .paso .num { font-size: 2.8rem; color: var(--acento); opacity: 0.45; }
+  .paso h4 { font-weight: 400; font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .paso p { font-size: 0.93rem; color: var(--gris); }
+
+  /* PAGO */
+  .pago-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 760px; margin: 2rem auto 0; }
+  .pago-box {
+    background: #fff; border: 1px solid var(--linea); border-radius: 6px; padding: 2rem;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.05); text-align: center;
+  }
+  .pago-box h3 { font-weight: 400; font-size: 1.3rem; margin-bottom: 0.8rem; }
+  .pago-box p { font-size: 0.92rem; color: var(--gris); margin-bottom: 1rem; }
+  .qr-img { width: 200px; max-width: 80%; height: auto; margin: 0 auto 1rem; display: block; border-radius: 6px; }
+  .pago-box table { width: 100%; border-collapse: collapse; font-size: 0.92rem; text-align: left; }
+  .pago-box td { padding: 0.55rem 0; border-bottom: 1px solid var(--linea); }
+  .pago-box td:first-child { color: var(--gris); width: 42%; }
+
+  /* FORMULARIO */
+  .formulario-seccion { background: #f0ebe0; }
+  .formulario {
+    max-width: 640px; margin: 2rem auto 0; background: var(--papel); padding: 2.8rem;
+    border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  }
+  .form-grupo { margin-bottom: 1.5rem; }
+  .form-grupo label { display: block; margin-bottom: 0.4rem; font-weight: bold; font-size: 0.95rem; }
+  .form-grupo input, .form-grupo textarea, .form-grupo select {
+    width: 100%; padding: 0.8rem; border: 1px solid var(--linea); border-radius: 3px;
+    font-family: Georgia, serif; font-size: 1rem; background: #fff;
+  }
+  .form-grupo textarea { min-height: 120px; resize: vertical; }
+  .form-grupo input:focus, .form-grupo textarea:focus, .form-grupo select:focus { outline: none; border-color: var(--acento); }
+  .btn-enviar {
+    width: 100%; background: var(--tinta); color: var(--papel); padding: 1.1rem; border: none;
+    border-radius: 3px; font-family: Arial, sans-serif; font-size: 1rem; letter-spacing: 1px;
+    cursor: pointer; transition: 0.3s; margin-top: 0.5rem;
+  }
+  .btn-enviar:hover { background: var(--acento); }
+  .form-nota { text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--gris); }
+
+  /* WHATSAPP FLOTANTE */
+  .whatsapp {
+    position: fixed; bottom: 22px; right: 22px; z-index: 200; background: #25d366; color: #fff;
+    padding: 0.85rem 1.3rem; border-radius: 50px; text-decoration: none; font-family: Arial, sans-serif;
+    font-size: 0.9rem; box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+
+  /* FOOTER */
+  footer { background: var(--tinta); color: #999; padding: 3rem 1.5rem; text-align: center; font-size: 0.9rem; }
+  footer .logo { color: var(--papel); margin-bottom: 1rem; }
+  footer a { color: var(--acento-claro); text-decoration: none; }
+
+  @media (max-width: 768px) {
+    .plan.destacado { transform: none; }
+    .formulario { padding: 1.8rem; }
+    nav .btn-nav { font-size: 0.75rem; padding: 0.5rem 0.9rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">PALABRAS QUE NO SALIERON</div>
+  <a href="#precios" class="btn-nav">VER PRECIOS</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <small class="etiqueta">Escritura emocional personalizada · Ecuador</small>
+    <h1>Cuando las palabras no te salen, <em>nosotros las escribimos contigo.</em></h1>
+    <p>Cartas, discursos y mensajes que suenan a ti, no a una plantilla. Para bodas, despedidas, perdones y los "te quiero" que llevas años queriendo decir. Desde <strong>$5</strong>.</p>
+    <div class="botones">
+      <a href="#precios" class="btn btn-principal">Ver planes y precios</a>
+      <a href="#formulario" class="btn btn-secundario">Cuéntame qué necesitas decir</a>
+    </div>
+    <div class="confianza">
+      <span>✔ Confidencialidad total</span>
+      <span>✔ Entrega en 5 a 7 días</span>
+      <span>✔ Pagas con De Una o transferencia</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="problema" id="problema">
+  <div class="container">
+    <small class="etiqueta">¿Te suena?</small>
+    <h2 class="titulo">Las palabras se quedan atrapadas</h2>
+    <div class="situaciones">
+      <div class="situacion">
+        <h3>En la boda de tu hija</h3>
+        <p>Quieres decirle cuánto la amas y cuánto te enorgullece. Pero al llegar el momento solo sale "que sean felices".</p>
+      </div>
+      <div class="situacion">
+        <h3>En el funeral de tu padre</h3>
+        <p>Quieres contar quién era realmente y lo que te enseñó. El dolor te bloquea, y lo que escribes suena genérico.</p>
+      </div>
+      <div class="situacion">
+        <h3>Reconciliarte con tu hermano</h3>
+        <p>Llevan años sin hablarse. Empiezas a escribir, borras, vuelves a empezar. No encuentras la frase que abra la puerta.</p>
+      </div>
+      <div class="situacion">
+        <h3>Antes de que tu hijo se vaya</h3>
+        <p>Se va a estudiar fuera. Quieres darle algo que lo acompañe, sin sonar cursi ni dramático.</p>
+      </div>
+      <div class="situacion">
+        <h3>Agradecer a quien te salvó</h3>
+        <p>Alguien estuvo cuando nadie más estuvo. "Gracias" se siente muy pequeño para lo que significó.</p>
+      </div>
+      <div class="situacion">
+        <h3>Decir "te amo" de verdad</h3>
+        <p>A tu pareja, a tu madre, a tu hijo. Quieres una forma que no sea la frase gastada y que capture lo que sientes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section id="precios">
+  <div class="container">
+    <small class="etiqueta">Planes y precios</small>
+    <h2 class="titulo">Elige el momento, nosotros ponemos las palabras</h2>
+    <p class="subtitulo">Pago único, sin suscripciones. Todos los planes incluyen escritura personalizada y confidencialidad total.</p>
+
+    <div class="precios-grid">
+
+      <div class="plan">
+        <h3>Mensaje Corto</h3>
+        <p class="para">Un gesto rápido que llega al corazón</p>
+        <div class="precio">$5 <small>USD</small></div>
+        <ul>
+          <li>Hasta 150 palabras</li>
+          <li>Felicitaciones, agradecimientos, "te quiero"</li>
+          <li>1 ronda de ajustes</li>
+          <li>Entrega en 48 horas</li>
+        </ul>
+        <a href="#pago" class="btn btn-deuna" data-plan="mensaje">Pagar con De Una</a>
+        <a href="#pago" class="btn btn-transf" data-plan="mensaje">Pagar por transferencia</a>
+      </div>
+
+      <div class="plan">
+        <h3>Carta Personal</h3>
+        <p class="para">Para decir lo que llevas dentro</p>
+        <div class="precio">$15 <small>USD</small></div>
+        <ul>
+          <li>Hasta 1 página</li>
+          <li>Agradecimiento, amor, cumpleaños</li>
+          <li>Llamada de 20 min</li>
+          <li>2 rondas de ajustes</li>
+        </ul>
+        <a href="#pago" class="btn btn-deuna" data-plan="carta">Pagar con De Una</a>
+        <a href="#pago" class="btn btn-transf" data-plan="carta">Pagar por transferencia</a>
+      </div>
+
+      <div class="plan destacado">
+        <span class="etiqueta-plan">MÁS PEDIDO</span>
+        <h3>Carta Profunda</h3>
+        <p class="para">Reconciliación, hijos, perdón</p>
+        <div class="precio">$25 <small>USD</small></div>
+        <ul>
+          <li>Hasta 2 páginas</li>
+          <li>Llamada de 30 min para tu historia</li>
+          <li>Reconciliación, carta para un hijo, legado</li>
+          <li>2 rondas de ajustes</li>
+          <li>PDF listo para imprimir</li>
+        </ul>
+        <a href="#pago" class="btn btn-deuna" data-plan="profunda">Pagar con De Una</a>
+        <a href="#pago" class="btn btn-transf" data-plan="profunda">Pagar por transferencia</a>
+      </div>
+
+      <div class="plan">
+        <h3>Momentos Únicos</h3>
+        <p class="para">Bodas, despedidas y homenajes</p>
+        <div class="precio">$50 <small>USD</small></div>
+        <ul>
+          <li>Discurso de boda, elogio fúnebre o despedida</li>
+          <li>Llamada de 45 min</li>
+          <li>Instrucciones de cómo decirlo</li>
+          <li>3 rondas de ajustes</li>
+          <li>PDF hermoso para imprimir</li>
+        </ul>
+        <a href="#pago" class="btn btn-deuna" data-plan="momento">Pagar con De Una</a>
+        <a href="#pago" class="btn btn-transf" data-plan="momento">Pagar por transferencia</a>
+      </div>
+
+    </div>
+    <p class="nota-precios">🔒 Si al leer tu carta no te emociona, te devolvemos el 100% de tu dinero.</p>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="proceso">
+  <div class="container">
+    <small class="etiqueta">Cómo funciona</small>
+    <h2 class="titulo">De tu confusión a sus lágrimas</h2>
+    <div class="pasos">
+      <div class="paso">
+        <div class="num">01</div>
+        <h4>Elige y paga</h4>
+        <p>Escoge tu plan y paga con De Una o transferencia.</p>
+      </div>
+      <div class="paso">
+        <div class="num">02</div>
+        <h4>Cuéntanos</h4>
+        <p>Llena el formulario con la historia. Si está desordenada, mejor: así sale lo más verdadero.</p>
+      </div>
+      <div class="paso">
+        <div class="num">03</div>
+        <h4>Escribimos</h4>
+        <p>En 5 a 7 días recibes el primer borrador. Lo ajustamos hasta que suene exactamente a ti.</p>
+      </div>
+      <div class="paso">
+        <div class="num">04</div>
+        <h4>Entrega final</h4>
+        <p>Recibes el texto en PDF, listo para leer, imprimir o enviar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGO -->
+<section id="pago">
+  <div class="container">
+    <small class="etiqueta">Pago</small>
+    <h2 class="titulo">Paga en segundos, sin complicaciones</h2>
+    <p class="subtitulo">Elige tu forma de pago, envía el comprobante por WhatsApp o email junto con tu solicitud y empezamos a escribir.</p>
+    <div class="pago-grid">
+
+      <div class="pago-box">
+        <h3>Pagar con De Una</h3>
+        <img class="qr-img" src="qr-deuna.png" alt="Código QR De Una - Almeida Bermudez Santiago Esteban">
+        <p>Abre De Una, escoge <strong>pagar a QR</strong>, escanea el código e ingresa el monto de tu plan.</p>
+        <p style="font-size:0.85rem;">Titular: ALMEIDA BERMUDEZ SANTIAGO ESTEBAN</p>
+      </div>
+
+      <div class="pago-box">
+        <h3>Transferencia bancaria</h3>
+        <table>
+          <tbody><tr><td>Banco</td><td>Banco Pichincha</td></tr>
+          <tr><td>Tipo de cuenta</td><td>Ahorros</td></tr>
+          <tr><td>Número de cuenta</td><td>2210891139</td></tr>
+          <tr><td>Titular</td><td>Santiago Almeida</td></tr>
+          <tr><td>Email comprobante</td><td>santialmeida23@gmail.com</td></tr>
+        </tbody></table>
+        <p style="margin-top:1rem; font-size:0.88rem;">En la referencia escribe tu nombre y el plan elegido.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="formulario-seccion" id="formulario">
+  <div class="container">
+    <small class="etiqueta">Empieza aquí</small>
+    <h2 class="titulo">Cuéntanos qué necesitas decir</h2>
+    <form class="formulario" action="https://formspree.io/f/TU_ID_AQUI" method="POST">
+      <div class="form-grupo">
+        <label for="plan">Elige tu plan</label>
+        <select name="plan" id="plan" required="">
+          <option value="">Selecciona un plan</option>
+          <option value="mensaje">Mensaje Corto · $5</option>
+          <option value="carta">Carta Personal · $15</option>
+          <option value="profunda">Carta Profunda · $25</option>
+          <option value="momento">Momentos Únicos · $50</option>
+        </select>
+      </div>
+      <div class="form-grupo">
+        <label for="tipo">¿Qué necesitas escribir?</label>
+        <select name="tipo" id="tipo" required="">
+          <option value="">Selecciona una opción</option>
+          <option value="reconciliacion">Carta de reconciliación</option>
+          <option value="boda">Discurso de boda</option>
+          <option value="funeral">Elogio fúnebre o despedida</option>
+          <option value="hijo">Carta para un hijo</option>
+          <option value="amor">Declaración de amor</option>
+          <option value="agradecimiento">Carta de agradecimiento</option>
+          <option value="cumpleanos">Discurso de cumpleaños</option>
+          <option value="postumo">Mensaje póstumo</option>
+          <option value="otro">Otro (descríbelo abajo)</option>
+        </select>
+      </div>
+      <div class="form-grupo">
+        <label for="metodo">¿Cómo pagaste o pagarás?</label>
+        <select name="metodo_pago" id="metodo" required="">
+          <option value="">Selecciona</option>
+          <option value="deuna">De Una</option>
+          <option value="transferencia">Transferencia bancaria</option>
+        </select>
+      </div>
+      <div class="form-grupo">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" name="nombre" id="nombre" required="">
+      </div>
+      <div class="form-grupo">
+        <label for="contacto">Tu email o WhatsApp</label>
+        <input type="text" name="contacto" id="contacto" required="" placeholder="Para contactarte">
+      </div>
+      <div class="form-grupo">
+        <label for="destinatario">¿A quién va dirigido?</label>
+        <input type="text" name="destinatario" id="destinatario" required="" placeholder="Ej: Mi hija, mi padre, mi hermano">
+      </div>
+      <div class="form-grupo">
+        <label for="historia">Cuéntanos la historia (no importa si es desordenada)</label>
+        <textarea name="historia" id="historia" required="" placeholder="¿Qué pasó? ¿Qué sientes? ¿Qué quieres que esa persona entienda?"></textarea>
+      </div>
+      <div class="form-grupo">
+        <label for="fecha">¿Cuándo lo necesitas?</label>
+        <input type="text" name="fecha" id="fecha" placeholder="Ej: En 3 semanas, para el 15 de marzo">
+      </div>
+      <div class="form-grupo">
+        <label for="adicional">¿Algo más que debamos saber?</label>
+        <textarea name="adicional" id="adicional" placeholder="Tono, estilo, anécdotas, cosas que NO quieres que se digan"></textarea>
+      </div>
+      <button type="submit" class="btn-enviar">ENVIAR MI SOLICITUD</button>
+      <p class="form-nota">Te contactaré en menos de 24 horas para agendar la llamada.</p>
+    </form>
+  </div>
+</section>
+
+<a href="https://wa.me/593994970503" class="whatsapp" target="_blank" rel="noopener">💬 Escríbenos por WhatsApp</a>
+
+<footer>
+  <div class="logo">PALABRAS QUE NO SALIERON</div>
+  <p>Escritura emocional personalizada · Ecuador</p>
+  <p style="margin-top:1rem;"><a href="#">Instagram</a> · 0994970503 · santialmeida23@gmail.com</p>
+  <p style="margin-top:2rem; font-size:0.8rem; opacity:0.5;">© 2026 Palabras Que No Salieron. Confidencialidad absoluta garantizada.</p>
+</footer>
+
+<script>
+  // Al elegir un plan, se preselecciona en el formulario
+  document.querySelectorAll('[data-plan]').forEach(el => {
+    el.addEventListener('click', () => {
+      document.getElementById('plan').value = el.dataset.plan;
+    });
+  });
+</script>
+
+
+</body></html>
